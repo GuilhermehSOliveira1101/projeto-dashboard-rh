@@ -2,7 +2,7 @@
 
 ## Preview do Dashboard
 
-![Dashboard RH](imagens/dashboard.png)
+![Dashboard RH](imagens/Dashboard.png)
 
 Dashboard interativo desenvolvido em Python para acompanhamento de indicadores de Recursos Humanos.
 
