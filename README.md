@@ -1,10 +1,14 @@
-# Dashboard RH
+# 📊 Dashboard RH
 
-Projeto desenvolvido em Python para análise de indicadores de Recursos Humanos.
+## Preview do Dashboard
+
+![Dashboard RH](imagens/dashboard.png)
+
+Dashboard interativo desenvolvido em Python para acompanhamento de indicadores de Recursos Humanos.
 
 ## Objetivo
 
-Construir um dashboard interativo para acompanhamento de métricas de RH utilizando Streamlit e Plotly.
+O projeto tem como objetivo demonstrar habilidades em análise de dados, manipulação de informações com Pandas e construção de dashboards interativos utilizando Streamlit e Plotly.
 
 ## Tecnologias Utilizadas
 
@@ -13,7 +17,7 @@ Construir um dashboard interativo para acompanhamento de métricas de RH utiliza
 * Streamlit
 * Plotly
 
-## Indicadores
+## Indicadores Monitorados
 
 * Total de Funcionários
 * Funcionários Ativos
@@ -21,11 +25,27 @@ Construir um dashboard interativo para acompanhamento de métricas de RH utiliza
 * Salário Médio
 * Turnover
 
-## Visualizações
+## Funcionalidades
 
-* Funcionários por Departamento
-* Distribuição por Status
-* Tabela Interativa de Funcionários
+* Filtro por departamento
+* KPIs dinâmicos
+* Gráfico de funcionários por departamento
+* Gráfico de distribuição por status
+* Tabela interativa de funcionários
+
+## Estrutura do Projeto
+
+```text
+projeto-dashboard-rh/
+│
+├── dashboard.py
+├── requirements.txt
+├── README.md
+├── dados/
+│   └── funcionarios.csv
+└── imagens/
+    └── dashboard.png
+```
 
 ## Como Executar
 
@@ -41,18 +61,6 @@ Execute o dashboard:
 python -m streamlit run dashboard.py
 ```
 
-## Estrutura do Projeto
-
-```text
-dashboard-rh/
-│
-├── dashboard.py
-├── requirements.txt
-├── README.md
-└── dados/
-    └── funcionarios.csv
-```
-
 ## Autor
 
-Projeto desenvolvido para fins de estudo e portfólio.
+Projeto desenvolvido para fins de estudo e composição de portfólio.
