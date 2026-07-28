@@ -1,0 +1,7 @@
+id,nome,departamento,salario,data_admissao,status
+1,Ana,TI,5500,2023-01-10,Ativo
+2,Pedro,RH,4200,2022-05-15,Ativo
+3,Carlos,Financeiro,6000,2021-07-20,Desligado
+4,Mariana,TI,7000,2020-03-01,Ativo
+5,Julia,RH,4800,2024-01-15,Ativo
+6,Lucas,Financeiro,5200,2022-11-05,Desligado
